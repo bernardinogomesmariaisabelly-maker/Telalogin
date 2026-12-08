@@ -1,0 +1,63 @@
+body {
+    display: flex;
+    justify-content: space-around;
+    align-items: center; 
+    min-height: 100vh;
+    margin: 0;
+
+    background-image: url("img/dark.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: rgb(143, 24, 24);
+}
+
+.formação{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#form{
+    width: 85%;
+    height: 50%;
+    max-width: 350px;
+    padding: 30px ;
+    background: rgba(27, 17, 167, 0.26);
+    border-radius: 15px;
+    backdrop-filter: blur(8px);
+
+}
+
+input {
+    padding: 10px;
+    border:  1px solid rgba(36, 132, 177, 0.226);
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    color: rgb(56, 12, 73);
+}
+
+.fort{
+    position: fixed;
+    bottom: 15px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+}
+
+
+.mandr{
+    background: #1676b8;
+    color: white;
+    padding: 12px;
+    border:  none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.mandr :hover{
+    background: #105080;
+    transform: scale(1.03);
+}
